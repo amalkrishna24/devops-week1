@@ -1,0 +1,20 @@
+ls - list files
+pwd - show current directory
+cd - change directory
+mkdir - create directory
+touch - create file
+rm - delete file
+cp - copy files
+mv - move or rename files
+cat - view file content
+nano - edit files
+chmod - change permissions
+chown - change ownership
+whoami - current user
+id - user info
+top - system monitoring
+df - disk usage
+free - memory usage
+uptime - system running time
+ping - network test
+curl - test URLs
